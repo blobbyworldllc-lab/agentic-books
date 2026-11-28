@@ -98,7 +98,7 @@ def upload_day(day_num):
         },
         'status': {
             'privacyStatus': 'public',
-            'selfDeclaredMadeForKids': False
+            'selfDeclaredMadeForKids': True  # toddler content: must be made for kids (COPPA / YouTube policy)
         }
     }
 

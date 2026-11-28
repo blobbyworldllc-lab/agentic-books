@@ -16,9 +16,6 @@ REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 from pipeline.stealth_browser.pinterest_publisher import publish_pin, check_can_publish as can_pin
-from pipeline.stealth_browser.fb_group_poster import post_to_facebook_group, is_facebook_logged_in
-from pipeline.stealth_browser.community_distributor import get_next_target_community, record_distribution_event, record_attempt
-from pipeline.stealth_browser.reddit_distributor import post_next_reddit_thread, is_reddit_logged_in
 from pipeline.growth.view_booster import run_view_booster
 from pipeline.growth.amazon_video_promoter import check_listing_visuals
 
@@ -102,32 +99,9 @@ def run_self_improvement_cycle():
     
     actions_taken = []
     
-    # 1. Autonomous Facebook Community Seeding Push
-    fb_ready = is_facebook_logged_in()
-    logging.info(f"Facebook profile authentication verified: {fb_ready}")
-    if fb_ready:
-        target, status = get_next_target_community()
-        if target:
-            group = target["group"]
-            logging.info(f"[SELF-IMPROVE] Executing stealth push to {group['name']} ({group['url']})...")
-            try:
-                success, msg = post_to_facebook_group(
-                    group_url=group["url"],
-                    copy_text=target["copy"],
-                    group_name=group["name"],
-                    headless=True
-                )
-                if success:
-                    record_distribution_event(target)
-                    actions_taken.append(f"Published community seed post to Facebook group: {group['name']}")
-                else:
-                    record_attempt(target, reason=msg)
-                    logging.info(f"[COMMUNITY RESULT] {msg}")
-                    actions_taken.append(f"Inspected Facebook group {group['name']}: {msg}")
-            except Exception as e:
-                logging.error(f"Error during community push: {e}", exc_info=True)
-                actions_taken.append(f"Attempted Facebook group {group['name']}: {str(e)[:100]}")
-    
+    # Facebook group and Reddit auto-posting removed (2026-11-28): both platforms treat it as spam
+    # and it risks the Blobby World accounts. Pinterest pins to our own boards stay.
+
     # 2. Autonomous Pinterest Multi-Board Expansion
     can_publish_pin, pin_count = can_pin()
     if can_publish_pin:
@@ -141,19 +115,6 @@ def run_self_improvement_cycle():
         except Exception as e:
             logging.error(f"Pinterest error: {e}")
 
-    # 3. Autonomous Reddit Community Seeding Push
-    try:
-        if is_reddit_logged_in():
-            r_success, r_msg = post_next_reddit_thread(headless=True)
-            if r_success:
-                actions_taken.append(f"Published Reddit discussion: {r_msg}")
-            else:
-                actions_taken.append(f"Reddit status: {r_msg}")
-        else:
-            logging.info("Reddit profile not logged in (run LOGIN_REDDIT.bat to initialize session).")
-    except Exception as e:
-        logging.error(f"Reddit distributor error: {e}")
-            
     # 4. Autonomous YouTube VSEO, Watch Loop & View Acceleration Push
     try:
         booster_results = run_view_booster()
