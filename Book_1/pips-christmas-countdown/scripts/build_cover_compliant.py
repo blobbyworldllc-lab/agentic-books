@@ -164,3 +164,6 @@ if __name__ == '__main__':
     out_dir.mkdir(parents=True, exist_ok=True)
     pdf_out = out_dir / 'Pips_Christmas_Countdown_Cover_Compliant.pdf'
     build(pdf_out)
+    import shutil
+    shutil.copy2(pdf_out, out_dir / 'Pips_Christmas_Countdown_Cover.pdf')
+    print(f"[Synchronized] {out_dir / 'Pips_Christmas_Countdown_Cover.pdf'}")

@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-11-29T20:25:47.372689+00:00",
+  "status": "READY_FOR_AMAZON_VIDEO_INJECTION",
+  "specs": {
+    "asin": "B0HPZ647J6",
+    "book_title": "Pip's Christmas Countdown",
+    "campaign_type": "Sponsored Brands Video",
+    "headline": "Count Down to Christmas with Pip! 25 Bedtime Rhymes & 50 Big Pages",
+    "primary_mobile_video": "pip_3d_coloring_amazon_pure_soothing.mp4",
+    "secondary_mobile_video": "pip_sledding_amazon_short.mp4",
+    "target_keywords": [
+      {
+        "keyword": "toddler christmas coloring book",
+        "match_type": "broad",
+        "bid": 0.65
+      },
+      {
+        "keyword": "christmas countdown book kids",
+        "match_type": "broad",
+        "bid": 0.7
+      },
+      {
+        "keyword": "advent calendar coloring book",
+        "match_type": "broad",
+        "bid": 0.65
+      }
+    ],
+    "creative_assets": {
+      "mobile_vertical_9x16": {
+        "file": "pip_3d_coloring_amazon_pure_soothing.mp4",
+        "url": "https://raw.githubusercontent.com/blobbyworldllc-lab/agentic-books/main/docs/videos/pip_3d_coloring_amazon_pure_soothing.mp4",
+        "resolution": "1080x1920",
+        "duration_sec": 9.5,
+        "audio": "pure soothing chimes (no voiceover)"
+      },
+      "sledding_action_9x16": {
+        "file": "pip_sledding_amazon_short.mp4",
+        "url": "https://raw.githubusercontent.com/blobbyworldllc-lab/agentic-books/main/docs/videos/pip_sledding_amazon_short.mp4",
+        "resolution": "1080x1920",
+        "duration_sec": 9.5,
+        "audio": "pure soothing chimes (no voiceover)"
+      }
+    }
+  },
+  "notes": "Engineered for auto-playing search video placement on mobile Amazon search feeds."
+}
