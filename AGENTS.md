@@ -44,3 +44,8 @@ Read `pipeline/AUTOPILOT.md` first: it is the single source of truth for the boo
    - **Financial Gatekeeper Single Interaction Protocol**: The ONLY situation requiring user interaction is when a task requires real monetary expenditure (e.g. ad campaign budget). The agent formulates the proposal with exact budget and duration, and asks the user for a simple binary Yes/No confirmation. Once approved, the agent executes and launches everything autonomously.
    - **Claude Strategy Alignment**: Whenever structuring marketing campaigns, major book launches, or strategic revisions, the agent checks and verifies the battle plan with Claude programmatically via `pipeline/growth/claude_advisor.py`, incorporates the structured plan, and implements everything.
 
+9. **Persistent Active Chrome Sessions (Zero Re-Login Burden)**:
+   - The user's default Chrome profile (`C:\Users\movov\AppData\Local\Google\Chrome\User Data`) holds persistent, active logins for **Google / YouTube Studio** (`studio.youtube.com`), **Amazon Ads** (`advertising.amazon.com`), **Amazon KDP & Reports** (`kdp.amazon.com`, `kdpreports.amazon.com`), **Meta Business Suite** (`business.facebook.com`), and **Instagram** (`instagram.com`).
+   - Any new session should connect directly to the running Chrome instance (via `chrome://inspect/#remote-debugging`) and reuse these active sessions rather than asking the user to log in again.
+
+
