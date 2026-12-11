@@ -449,9 +449,17 @@
           "rating": null,
           "review_count": null,
           "price": 1.99
+        },
+        {
+          "timestamp": "2026-12-11T17:19:49.580216+00:00",
+          "bsr": null,
+          "category_ranks": [],
+          "rating": null,
+          "review_count": null,
+          "price": 1.99
         }
       ],
-      "last_checked": "2026-12-08T12:33:33.525017+00:00",
+      "last_checked": "2026-12-11T17:19:49.580216+00:00",
       "active": true
     }
   ]
