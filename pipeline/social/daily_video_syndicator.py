@@ -132,6 +132,13 @@ def run_daily_video_syndication(share_now=True):
     video_url = f"{BASE_GITHUB_RAW}/{asset['filename']}"
     print(f"=== Starting Diversified Daily Syndication: {asset['title']} (ID: {asset['id']}) ===")
     print(f"Video URL: {video_url}")
+
+    # Strict deduplication: never re-post a video_id that was already sent to Instagram
+    already_sent_ig = {
+        h.get("video_id")
+        for h in history
+        if any(k.startswith("instagram_") and v == "sent" for k, v in (h.get("results") or {}).items())
+    }
     
     channels_grid = get_all_active_channels()
     results = {}
@@ -165,6 +172,11 @@ def run_daily_video_syndication(share_now=True):
             if service == "pinterest":
                 print(f"[pinterest] {display}: Handled natively by Playwright Pinterest publisher on board 'Christmas Coloring Pages for Kids' (bypassing Buffer board error).")
                 results[f"{service}_{ch_id}"] = "skipped: managed by native stealth publisher"
+                continue
+
+            if service == "instagram" and asset["id"] in already_sent_ig:
+                print(f"[instagram] {display}: skipped duplicate ({asset['id']} already posted)")
+                results[f"{service}_{ch_id}"] = f"skipped: duplicate ({asset['id']})"
                 continue
 
             # Format caption based on channel limits
