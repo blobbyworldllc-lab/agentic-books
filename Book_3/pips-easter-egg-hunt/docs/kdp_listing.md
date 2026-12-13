@@ -1,5 +1,5 @@
-# KDP listing — Pip's Easter Egg Hunt (v2, after compliance team round 1)
-Title: Pip's Easter Egg Hunt   (cover must match exactly, straight apostrophe)
+# KDP listing — Tuft's Easter Egg Hunt (v2, after compliance team round 1)
+Title: Tuft's Easter Egg Hunt   (cover must match exactly, straight apostrophe)
 Subtitle (single source of truth, mirrored in captions.py SUBTITLE): A Rhyming Easter Coloring Book for Toddlers Ages 2-5: 30 Big & Easy Pages with a Hidden Butterfly Game
 Author: Blobby World Official
 Reading age: min 2 / max 5  (AUTOPILOT 3-6 overridden for toddler format; record in gate.md)
@@ -17,8 +17,8 @@ Keywords (7):
 7 fine motor skills preschool learning activity
 Categories (confirm each path exists in the KDP picker at submit; if absent use the nearest Coloring Books / Easter node; no category implying a different age band than 2-5): Children's Books > Activities, Crafts & Games > Coloring Books; Children's Books > Holidays & Celebrations > Easter; third (Animals > Penguins) only if offered.
 Description (HTML):
-<b>Pip, the penguin in the striped scarf, has lost the Golden Egg. Can your little one help find it?</b>
-<p>Follow Pip, Hops the bunny and their springtime friends past puddles, a rainbow and a red barn to a cozy burrow, a happy picnic and a sleepy bedtime.</p>
+<b>Tuft, the penguin in the striped scarf, has lost the Golden Egg. Can your little one help find it?</b>
+<p>Follow Tuft, Hops the bunny and their springtime friends past puddles, a rainbow and a red barn to a cozy burrow, a happy picnic and a sleepy bedtime.</p>
 <p><b>What is inside</b></p>
 <ul>
 <li>30 big, bold, easy-to-color designs for chunky crayons and small hands, ages 2-5</li>
@@ -30,11 +30,11 @@ Description (HTML):
 <p>A fun, candy-free Easter activity and gift for toddler boys and girls, for car rides, quiet time or bedtime. Coloring tools are not included. Adult supervision recommended for children under 3. Paperback book with no small parts, stickers or add-ons.</p>
 
 ## Gate notes
-- Names: Scout->Bramble (LeapFrog Scout collision), Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit dropped. Never mention Peppa/Pingu/Penguin Pip/seek-and-find anywhere. Golden Egg is a story prop only, never a keyword or series name.
-- Pip art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
+- Names: Scout->Bramble (LeapFrog Scout collision), Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit dropped. Never mention Peppa/Pingu/Penguin Tuft/seek-and-find anywhere. Golden Egg is a story prop only, never a keyword or series name.
+- Tuft art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
 - Butterfly claim: description says Flutter 'hides in the coloring designs'. Verify exactly one butterfly on all 30 design pages via contact sheets; only then upgrade to 'on every coloring design'. If any page lacks one, keep the soft wording.
 - To run before submit: USPTO tmsearch Class 16/41 on exact title + Amazon title search; check Golden Egg records 75550547, 76231483, 77857402, 85702021 classes.
-- Also before submit: USPTO tmsearch for PIP and PIP'S (Class 16/41/28) with penguin; Amazon title searches 'Pip penguin' and 'Easter Egg Hunt' (record top-10; abort or alter subtitle if a live mark or look-alike series from one author with penguin Pip plus a find game appears).
+- Also before submit: USPTO tmsearch for PIP and PIP'S (Class 16/41/28) with penguin; Amazon title searches 'Tuft penguin' and 'Easter Egg Hunt' (record top-10; abort or alter subtitle if a live mark or look-alike series from one author with penguin Tuft plus a find game appears).
 - Secular Easter only (eggs, bunnies, spring, picnic); no religious text or imagery on any page, cover or listing.
 - Age override: AUTOPILOT gate 5b/stage 2 say ages 3-6; this toddler-format book uses 2-5 with the supervision/no-small-parts line. Override recorded in gate.md; AUTOPILOT.md itself left unedited.
 - Price: keep $9.99 (KDP 60% tier needs >= $9.99; reviewer's $7.99 suggestion would drop to 50%). Bonus-page bullet stays only if those pages are in the final PDF. Easter 2027 Mar 28/Apr 4: verify; target Live mid-Feb at latest.
