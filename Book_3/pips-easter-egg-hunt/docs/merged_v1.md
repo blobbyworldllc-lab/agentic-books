@@ -21,7 +21,7 @@ Description: Pip the penguin has lost the Golden Egg! Follow Pip, Hops the bunny
 11 Crack! A speckled egg wobbled and shook. / Out popped Sunny the chick with a curious look!
 12 Sunny led them to the barn, so red and tall. / They peeked in the hay: no egg at all!
 13 Pip held his magnifying glass up high to see. / "No egg yet! But Flutter, where can you be?"
-14 "No egg on my leaf," the ladybug said. / "But I saw something shine, on the hill straight ahead!"
+14 "No egg on my leaf," the ladybug said. / "But I saw something shine on the hill ahead!"
 15 Buzz-buzz! Two bees hummed a tune on a flower. / "Rest a bit, Pip! Rest for an hour!"
 16 Hoot the owl blinked from his tree up high. / "I saw something golden... a shimmer, nearby!"
 17 Tip-tap, tip-tap, wagon wheels up the hill. / Up, up, up they went... and then they stood still.
@@ -37,4 +37,4 @@ Description: Pip the penguin has lost the Golden Egg! Follow Pip, Hops the bunny
 27 "You did it!" sang Hops, and he hugged Pip so tight. / The friends all cheered with all of their might!
 28 Time for a picnic with cupcakes and cake! / Pip gave every friend a big slice to take.
 29 Balloons and a party, and dancing in rows! / Pip wiggled his flippers and wiggled his toes!
-30 Tip-tap, tip-tap, to his cozy bed Pip crept. / "Goodnight, Flutter!" he whispered, and sweetly he slept.
+30 Tip-tap, tip-tap, to his cozy bed Pip crept. / "Goodnight, Flutter!" he whispered, and sweetly slept.
