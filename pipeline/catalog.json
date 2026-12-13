@@ -147,9 +147,17 @@
           "rating": 5.0,
           "review_count": 2,
           "price": 7.99
+        },
+        {
+          "timestamp": "2026-12-13T15:12:32.329936+00:00",
+          "bsr": 2131718,
+          "category_ranks": [],
+          "rating": 5.0,
+          "review_count": 19,
+          "price": 7.99
         }
       ],
-      "last_checked": "2026-12-12T16:13:23.514698+00:00"
+      "last_checked": "2026-12-13T15:12:32.329936+00:00"
     },
     {
       "slug": "glitch-boy-theme-park-of-doom",
@@ -311,9 +319,22 @@
           "rating": 4.6,
           "review_count": null,
           "price": 1.99
+        },
+        {
+          "timestamp": "2026-12-13T15:12:34.145139+00:00",
+          "bsr": null,
+          "category_ranks": [
+            {
+              "category": "Kindle Store",
+              "rank": 2648244
+            }
+          ],
+          "rating": 4.6,
+          "review_count": null,
+          "price": 1.99
         }
       ],
-      "last_checked": "2026-12-12T16:13:25.063736+00:00",
+      "last_checked": "2026-12-13T15:12:34.145139+00:00",
       "active": true
     },
     {
@@ -491,9 +512,22 @@
           "rating": null,
           "review_count": null,
           "price": 1.99
+        },
+        {
+          "timestamp": "2026-12-13T15:12:35.763469+00:00",
+          "bsr": null,
+          "category_ranks": [
+            {
+              "category": "Kindle Store",
+              "rank": 4886712
+            }
+          ],
+          "rating": null,
+          "review_count": null,
+          "price": 1.99
         }
       ],
-      "last_checked": "2026-12-12T16:13:26.565128+00:00",
+      "last_checked": "2026-12-13T15:12:35.763469+00:00",
       "active": true
     }
   ]
