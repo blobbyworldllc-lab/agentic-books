@@ -14,3 +14,6 @@
 - p27 caption changed to 'Then everyone cheered with all of their might!' (matches art: no other characters).
 - Also seen for TUFT: TUFTCON (Tuft the World LLC, Class 41, pending, unrelated), TUFT-TOYS 73104219 (1970s, presumed dead); near-misses TUFFY BOOKS INC, 'Tufty' squirrel (different word/animal).
 - Rename QA: grep final interior PDF text, cover text, bonus pages and listing for 'Pip' (case-insensitive): must be zero hits. Book 1 may be named only in a back-matter 'More adventures' list, never on the cover or in metadata.
+- RENAME 2: Tuft -> Bamo (rubric v2 child-speech filter; speech-language judge Bamo 44/50, Mopo 37, Mubo 34; weighted team scores Mopo 8.05, Bamo 8.0, Mubo 7.6). Title "Bamo's Easter Egg Hunt". Pronunciation line (BAH-mo) to add to the title/copyright page.
+- OFFICIAL USPTO tmsearch (Chrome, 2026-12-12): TUFT 145 results, no live book/toy/entertainment mark (only TUFT-TAC Cl16 adhesives). MOPO 13 results, live only Cl 9/11/25/45 unrelated. BAMO 5 results: live BAMO! Cl 5 insect repellent, BAMO Cl 35/42 interior design, BAMO WELLNESS Cl 21 toothbrushes; none in Cl 9/16/28/41 -> CLEAR on USPTO. Amazon 'Bamo' book search still to run before submit.
+- Rename QA: grep final PDFs/cover/listing for 'Pip' and 'Tuft' (zero hits).
