@@ -32,9 +32,8 @@ Description (HTML):
 ## Gate notes
 - Names: Scout->Bramble (LeapFrog Scout collision), Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit dropped. Never mention Peppa/Pingu/Penguin Pip/seek-and-find anywhere. Golden Egg is a story prop only, never a keyword or series name.
 - Pip art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
-- Butterfly claim: verify exactly one butterfly on all 30 final pages via contact sheets before keeping 'on every page'; otherwise soften.
+- Butterfly claim: description says Flutter 'hides in the coloring designs'. Verify exactly one butterfly on all 30 design pages via contact sheets; only then upgrade to 'on every coloring design'. If any page lacks one, keep the soft wording.
 - To run before submit: USPTO tmsearch Class 16/41 on exact title + Amazon title search; check Golden Egg records 75550547, 76231483, 77857402, 85702021 classes.
 - Also before submit: USPTO tmsearch for PIP and PIP'S (Class 16/41/28) with penguin; Amazon title searches 'Pip penguin' and 'Easter Egg Hunt' (record top-10; abort or alter subtitle if a live mark or look-alike series from one author with penguin Pip plus a find game appears).
 - Secular Easter only (eggs, bunnies, spring, picnic); no religious text or imagery on any page, cover or listing.
-- "On every design" butterfly claim restored only after contact-sheet QA passes.
-- Age override: AUTOPILOT gate 5b/stage 2 say ages 3-6; this toddler-format book uses 2-5 with the supervision/no-small-parts line. Override recorded here and in gate.md; AUTOPILOT.md itself left unedited.
+- Age override: AUTOPILOT gate 5b/stage 2 say ages 3-6; this toddler-format book uses 2-5 with the supervision/no-small-parts line. Override recorded in gate.md; AUTOPILOT.md itself left unedited.
