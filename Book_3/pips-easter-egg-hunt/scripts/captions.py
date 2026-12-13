@@ -9,7 +9,7 @@ CAST = [
 ]
 # (page, caption, scene prompt) " / " = line break. Pages 1-6 art already generated (page 3 to be regenerated with wagon).
 PAGES = [
- (1, 'Pip woke to the sun, and the snow was all gone! / "Hello, Spring! Find Flutter the butterfly!" Pip said.', 'Pip the penguin stretching happily outside his cozy little house, a big smiling sun above, a few tulips and daisies'),
+ (1, 'Pip woke to the sun, and the snow was all gone! / "Hello, Spring! Find Flutter the butterfly on the lawn!"', 'Pip the penguin stretching happily outside his cozy little house, a big smiling sun above, a few tulips and daisies'),
  (2, 'Hop, hop! Here came Hops with his basket so wide. / "The Golden Egg\'s missing!" he sniffled and sighed.', 'Pip the penguin and Hops the bunny, Hops holding a big empty basket and looking worried, Pip listening kindly'),
  (3, '"I\'ll help!" Pip said. "Let\'s pack up a snack!" / Into the wagon, then off down the track!', 'Pip the penguin pulling a little wagon packed with a picnic basket of carrots and crackers, Hops the bunny walking beside, one curved path line'),
  (4, 'Tip-tap, tip-tap, down the tulip row. / "Is the egg in the daisies?" Pip peeked down low.', 'Pip the penguin peeking between big tulips and daisies in a row, a garden path'),
