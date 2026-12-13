@@ -1,5 +1,6 @@
+# SUPERSEDED by docs/kdp_listing.md (v2). Only the Captions section below is authoritative. Do not reuse Names, Subtitle, Keywords, Categories or Description from this file.
 # Pip's Easter Egg Hunt — merged v1 (Team A base + Judge 1/2 merge plan)
-Names: Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit->Bramble. Cast: Pip, Flutter (hidden butterfly), Hops, Puddles, Woolly, Sunny, Hoot, Rusty, Bramble, Nutmeg.
+Names: Waddles->Puddles, Peep->Sunny, Fern->Rusty, Scout->Bramble. Cast: Pip, Flutter (hidden butterfly), Hops, Puddles, Woolly, Sunny, Hoot, Rusty, Bramble, Nutmeg.
 Title: Pip's Easter Egg Hunt
 Subtitle: Easter Basket Stuffer Coloring Book for Toddlers Ages 2-5: 30 Big & Easy Rhyming Story Pages with a Find-the-Butterfly Game
 Price: $9.99 | Author: Blobby World Official | AI disclosure: text = Claude (AI-generated), images = Google Gemini (AI-generated)

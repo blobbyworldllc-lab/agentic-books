@@ -4,9 +4,9 @@ Subtitle: A Rhyming Easter Coloring Book for Toddlers Ages 2-5: 30 Big & Easy Pa
 Author: Blobby World Official
 Reading age: min 2 / max 5  (AUTOPILOT 3-6 overridden for toddler format; record in gate.md)
 Price: $9.99 (60% tier), worldwide, Expanded Distribution OFF. Do not publish a royalty figure; read printing cost from KDP price screen.
-Low-content: No. Trim 8.5x11, no bleed interior, B&W white paper, fonts embedded.
+Low-content: No (30 original illustrated designs with original rhymes; blank backs are print spacing). Re-confirm the KDP form shows no low-content flag before submit. Trim 8.5x11, no bleed interior, B&W white paper, fonts embedded.
 AI disclosure (KDP form): Text = AI-generated (Claude). Images = AI-generated (Google Gemini). Translations = No. No AI sentence in description.
-Copyright-page line: Text and illustrations were generated with AI tools (Claude and Google Gemini) and reviewed and edited by the publisher.
+Copyright-page line: Text and illustrations were created with AI tools (Claude and Google Gemini). All pages were reviewed by the publisher.
 Keywords (7): 
 1 easter gifts for toddler boys and girls
 2 candy free easter basket stuffer toddler
@@ -15,15 +15,15 @@ Keywords (7):
 5 big simple coloring pages for little hands
 6 spring animals coloring book preschool
 7 egg hunt book for 2 3 4 year olds
-Categories (use exact picker paths): Children's Books > Activities, Crafts & Games > Coloring Books; Children's Books > Holidays & Celebrations > Easter; third (Animals > Penguins) only if offered.
+Categories (confirm each path exists in the KDP picker at submit; if absent use the nearest Coloring Books / Easter node; no category implying a different age band than 2-5): Children's Books > Activities, Crafts & Games > Coloring Books; Children's Books > Holidays & Celebrations > Easter; third (Animals > Penguins) only if offered.
 Description (HTML):
-<b>Pip the penguin has lost the Golden Egg. Can your little one help find it?</b>
+<b>Pip, the penguin in the striped scarf, has lost the Golden Egg. Can your little one help find it?</b>
 <p>Follow Pip, Hops the bunny and their springtime friends past puddles, a rainbow and a red barn to a cozy burrow, a happy picnic and a sleepy bedtime.</p>
 <p><b>What is inside</b></p>
 <ul>
 <li>30 big, bold, easy-to-color designs for chunky crayons and small hands, ages 2-5</li>
-<li>A two-line rhyme on every page, made to read aloud</li>
-<li>A tiny butterfly named Flutter hides on every page for your child to find</li>
+<li>A two-line rhyme on every coloring design, made to read aloud</li>
+<li>A tiny butterfly named Flutter hides in the coloring designs for your child to find</li>
 <li>One design per sheet with a blank page behind it</li>
 <li>Bonus pages: How to Play, Egg Hunt Checklist, Find-Flutter Tally and Egg Hunt Champion certificate</li>
 </ul>
@@ -34,3 +34,7 @@ Description (HTML):
 - Pip art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
 - Butterfly claim: verify exactly one butterfly on all 30 final pages via contact sheets before keeping 'on every page'; otherwise soften.
 - To run before submit: USPTO tmsearch Class 16/41 on exact title + Amazon title search; check Golden Egg records 75550547, 76231483, 77857402, 85702021 classes.
+- Also before submit: USPTO tmsearch for PIP and PIP'S (Class 16/41/28) with penguin; Amazon title searches 'Pip penguin' and 'Easter Egg Hunt' (record top-10; abort or alter subtitle if a live mark or look-alike series from one author with penguin Pip plus a find game appears).
+- Secular Easter only (eggs, bunnies, spring, picnic); no religious text or imagery on any page, cover or listing.
+- "On every design" butterfly claim restored only after contact-sheet QA passes.
+- Age override: AUTOPILOT gate 5b/stage 2 say ages 3-6; this toddler-format book uses 2-5 with the supervision/no-small-parts line. Override recorded here and in gate.md; AUTOPILOT.md itself left unedited.
