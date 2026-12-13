@@ -34,7 +34,8 @@ Description (HTML):
 - Bamo art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
 - Butterfly claim: description says Flutter 'hides in the coloring designs'. Verify exactly one butterfly on all 30 design pages via contact sheets; only then upgrade to 'on every coloring design'. If any page lacks one, keep the soft wording.
 - To run before submit: USPTO tmsearch Class 16/41 on exact title + Amazon title search; check Golden Egg records 75550547, 76231483, 77857402, 85702021 classes.
-- Also before submit: USPTO tmsearch for TUFT and TUFT'S (Class 9/16/28/41), including phonetic variants TUFTY and TUFFT; Amazon title searches 'Bamo penguin', "Bamo's Easter Egg Hunt" and 'Easter Egg Hunt' (record top-10; abort or alter the subtitle if a live mark, or a look-alike series from one author with a penguin Bamo plus a find game, appears).
+- Also before submit: Amazon title searches 'Bamo penguin', "Bamo's Easter Egg Hunt" and 'Easter Egg Hunt' (record top-10; abort or alter the subtitle if a look-alike series from one author with a penguin named Bamo plus a find game appears). USPTO BAMO already cleared in gate.md (live marks only Cl 5/21/35/42).
+- Title page line under the title: "Meet Bamo (say: BAH-mo)!" (interior only; not in KDP title, subtitle or keywords).
 - Secular Easter only (eggs, bunnies, spring, picnic); no religious text or imagery on any page, cover or listing.
 - Age override: AUTOPILOT gate 5b/stage 2 say ages 3-6; this toddler-format book uses 2-5 with the supervision/no-small-parts line. Override recorded in gate.md; AUTOPILOT.md itself left unedited.
 - Price: keep $9.99 (KDP 60% tier needs >= $9.99; reviewer's $7.99 suggestion would drop to 50%). Bonus-page bullet stays only if those pages are in the final PDF. Easter 2027 Mar 28/Apr 4: verify; target Live mid-Feb at latest.
