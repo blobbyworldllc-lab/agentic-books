@@ -1,7 +1,7 @@
 # Gate log (Book 3)
 - Age override 2-5 vs AUTOPILOT 3-6 (toddler format, supervision line in description).
-- Open blocking checks: USPTO PIP/PIP'S + exact title, Amazon title searches, Golden Egg records, contact-sheet butterfly QA, Previewer, page count even, fonts embedded.
-- Compliance scores: R1 7.0/8.3; R2 9.1/8.9; R3 pending.
+- Open blocking checks: official TESS TUFT Cl 9/16/28/41 + Amazon 'Tuft' searches, Golden Egg records, contact-sheet butterfly QA, Previewer, page count even, fonts embedded. (PIP verdict applies to the old name only; Book 1 unchanged.)
+- Compliance scores: R1 7.0/8.3; R2 9.1/8.9; R3 9.5/9.3; R4 (Tuft) 9.5/9.2, IP to 9.5 after TUFT checks logged clean.
 - Secular Easter only; no religious text or imagery on any page, cover or listing.
 - Copyright-page line must appear verbatim in the interior: "Text and illustrations were created with AI tools (Claude and Google Gemini). All pages were reviewed by the publisher." Confirm in built PDF before upload.
 - IP checks (2026-12-12, web mirrors only; official USPTO tmsearch not reachable): 'PIP' LIVE reg 7368353 (serial 97547593), Class 16 "printed picture books; printed story books; series of printed children's books", owner Perfectly Imperfect Press LLC, registered 2024-04-23. Other PIP marks: Pip Studio Holding BV reg 4051426 (Cl 16/18/21/24/25, stationery/home goods); PIP 4846541 status unclear; PIP 3679715 cancelled. Exact title "Pip's Easter Egg Hunt": no hit; only Peppa Pig "[Name]'s Easter Egg Hunt" titles. Amazon top-10 not queryable via search; B&N/Walmart results show generic Easter coloring books only, no penguin-Pip find series.
@@ -12,3 +12,5 @@
 - RENAME: Pip -> Tuft (naming competition, 3 teams + judge; Tuft 39/50 tied Dibby, wins on meter; fallback Dibby). Title now "Tuft's Easter Egg Hunt". Tuft not yet formally cleared: still run TESS TUFT Cl 16/28/41/9 and Amazon 'Tuft' book search before submit. Prior PIP risk no longer applies to this book (Book 1 unchanged). Page 9/19 meter tweaked, p13 'clump', Puddles 'head crest'.
 - IP checks TUFT (2026-12-12, web mirrors only): no exact TUFT/TUFT'S mark surfaced in Class 16 books. Nearest: TUFFY (series of children's books, CANCELLED 1984), THE TALES OF TUFFY (abandoned 1999), TUFF TURTLE PUBLISHING (cancelled 2015), TUFF family in unrelated classes; 'TS' mark associated with TUFT SOLUTIONS is Class 41 (active, unrelated design mark). No 'Tuft' penguin children's book found. Amazon top-10 not queryable. Verdict: CLEAR on available evidence, pending official TESS TUFT Cl 9/16/28/41 and Amazon 'Tuft' search before submit.
 - p27 caption changed to 'Then everyone cheered with all of their might!' (matches art: no other characters).
+- Also seen for TUFT: TUFTCON (Tuft the World LLC, Class 41, pending, unrelated), TUFT-TOYS 73104219 (1970s, presumed dead); near-misses TUFFY BOOKS INC, 'Tufty' squirrel (different word/animal).
+- Rename QA: grep final interior PDF text, cover text, bonus pages and listing for 'Pip' (case-insensitive): must be zero hits. Book 1 may be named only in a back-matter 'More adventures' list, never on the cover or in metadata.
