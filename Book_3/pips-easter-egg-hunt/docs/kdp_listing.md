@@ -27,4 +27,10 @@ Description (HTML):
 <li>One design per sheet with a blank page behind it</li>
 <li>Bonus pages: How to Play, Egg Hunt Checklist, Find-Flutter Tally and Egg Hunt Champion certificate</li>
 </ul>
-<p>A fun, candy-free Easter activity for little ones, for car rides, quiet time or bedtime. Always supervise young children with crayons.</p>
+<p>A fun, candy-free Easter activity for little ones, for car rides, quiet time or bedtime. Coloring tools are not included. Adult supervision recommended for children under 3. Paperback book with no small parts, stickers or add-ons.</p>
+
+## Gate notes
+- Names: Scout->Bramble (LeapFrog Scout collision), Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit dropped. Never mention Peppa/Pingu/Penguin Pip/seek-and-find anywhere. Golden Egg is a story prop only, never a keyword or series name.
+- Pip art QA: round chick-penguin, single striped scarf + pom-pom hat; reject any page resembling Pingu, Tux or Happy Feet; page 11-12 chick is a small fluffy baby chick (no marshmallow/Peeps look).
+- Butterfly claim: verify exactly one butterfly on all 30 final pages via contact sheets before keeping 'on every page'; otherwise soften.
+- To run before submit: USPTO tmsearch Class 16/41 on exact title + Amazon title search; check Golden Egg records 75550547, 76231483, 77857402, 85702021 classes.

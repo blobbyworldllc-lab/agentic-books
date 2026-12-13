@@ -5,7 +5,7 @@ CAST = [
     ("Pip", "a little round penguin with a big knitted scarf and a pom-pom hat"),
     ("Flutter", "a small smiling butterfly with four simple wings who hides on every page"),
     ("Hops", "a bunny"), ("Puddles", "a duckling"), ("Woolly", "a lamb"), ("Sunny", "a chick"),
-    ("Hoot", "an owl"), ("Rusty", "a fox cub"), ("Scout", "a puppy"), ("Nutmeg", "a squirrel"),
+    ("Hoot", "an owl"), ("Rusty", "a fox cub"), ("Bramble", "a puppy"), ("Nutmeg", "a squirrel"),
 ]
 # (page, caption, scene prompt) " / " = line break. Pages 1-6 art already generated (page 3 to be regenerated with wagon).
 PAGES = [
@@ -21,15 +21,15 @@ PAGES = [
  (10, 'The rain stopped. And look! A rainbow so high! / "Maybe the egg\'s at the end of the sky!"', 'A big rainbow with four wide bands and two simple clouds, Pip and Hops small at the bottom pointing up'),
  (11, 'Crack! A speckled egg wobbled and shook. / Out popped Sunny the chick with a curious look!', 'A big speckled egg cracked open (five big dots), Sunny the chick popping out, Pip beside watching with wide eyes'),
  (12, 'Sunny led them to the barn, so red and tall. / They peeked in the hay: no egg at all!', 'A big simple barn (rectangle, triangle roof, one big door, one round hay pile), Sunny the chick and Pip in front'),
- (13, 'Pip held his big glass up high to see. / "No egg yet! But Flutter, where can you be?"', 'Pip holding a giant round magnifying glass over one tuft of grass with four big blades. Make the butterfly slightly larger here, about 1.25 inch'),
+ (13, 'Pip held his magnifying glass up high to see. / "No egg yet! But Flutter, where can you be?"', 'Pip holding a giant round magnifying glass over one tuft of grass with four big blades. Make the butterfly slightly larger here, about 1.25 inch'),
  (14, '"No egg on my leaf," the ladybug said. / "But I saw something shine, on the hill straight ahead!"', 'A big smiling ladybug on one big leaf, Pip leaning in to listen, a small simple hill outline in the distance'),
  (15, 'Buzz-buzz! Two bees hummed a tune on a flower. / "Rest a bit, Pip! Rest for an hour!"', 'One giant sunflower (big round center, eight petals), two big round bees above it, Pip sitting leaning on the stem'),
  (16, 'Hoot the owl blinked from his tree up high. / "I saw something golden... a shimmer, nearby!"', 'A big tree (thick trunk, cloud-shaped crown, one thick branch), Hoot the owl sitting large on the branch, Pip looking up'),
  (17, 'Tip-tap, tip-tap, wagon wheels up the hill. / Up, up, up they went... and then they stood still.', 'Pip pulling a small wagon with two big wheels up one gentle curved hill, Hops pushing from behind'),
  (18, 'Rusty the fox cub had a kite to share. / It danced and it swooped in the springtime air.', 'Rusty the fox cub holding a big diamond kite with a three-bow tail, one cloud'),
  (19, 'Pip held the string as the kite soared high. / "Wheee!" laughed Pip. "It\'s dancing in the sky!"', 'Pip holding the string of a big diamond kite high in the sky (single string line), Rusty small and cheering'),
- (20, 'Scout the puppy dug a hole in the ground. / He found his old bone, but no egg around!', 'Scout the puppy digging, with four big dirt blobs flying and a bone in the hole, Pip beside watching'),
- (21, 'Scout was muddy! He needed a scrub. / Pip piled on the bubbles. Scrub-a-dub-dub!', 'Scout the puppy sitting in one round tub with six big bubble circles, Pip beside with a sponge'),
+ (20, 'Bramble the puppy dug a hole in the ground. / He found his old bone, but no egg around!', 'Bramble the puppy digging, with four big dirt blobs flying and a bone in the hole, Pip beside watching'),
+ (21, 'Bramble was muddy! He needed a scrub. / Pip piled on the bubbles. Scrub-a-dub-dub!', 'Bramble the puppy sitting in one round tub with six big bubble circles, Pip beside with a sponge'),
  (22, '"I saw a gold shimmer," Nutmeg said with a grin. / "Follow the path to the burrow, then in!"', 'Nutmeg the squirrel standing on a stump holding a big acorn and pointing, one curved path line to a round burrow hole, Pip beside'),
  (23, 'Tip-tap, tip-tap, down the burrow so deep, / three baby bunnies were fast asleep.', 'Three big round sleeping baby bunnies in a row (closed-eye arcs) inside a big arched burrow doorway, one carrot, Pip tiptoeing at the edge'),
  (24, 'Pip and Hops found a basket of eggs, painted bright. / But which one is golden? None. Not quite right!', 'One big basket with five big eggs, each with one different simple pattern (stripe, dots, zigzag, heart, plain), Pip and Hops scratching their heads'),

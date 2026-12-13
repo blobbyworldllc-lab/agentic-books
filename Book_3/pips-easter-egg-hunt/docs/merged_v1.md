@@ -1,5 +1,5 @@
 # Pip's Easter Egg Hunt — merged v1 (Team A base + Judge 1/2 merge plan)
-Names: Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit->Scout. Cast: Pip, Flutter (hidden butterfly), Hops, Puddles, Woolly, Sunny, Hoot, Rusty, Scout, Nutmeg.
+Names: Waddles->Puddles, Peep->Sunny, Fern->Rusty, Biscuit->Bramble. Cast: Pip, Flutter (hidden butterfly), Hops, Puddles, Woolly, Sunny, Hoot, Rusty, Bramble, Nutmeg.
 Title: Pip's Easter Egg Hunt
 Subtitle: Easter Basket Stuffer Coloring Book for Toddlers Ages 2-5: 30 Big & Easy Rhyming Story Pages with a Find-the-Butterfly Game
 Price: $9.99 | Author: Blobby World Official | AI disclosure: text = Claude (AI-generated), images = Google Gemini (AI-generated)
@@ -19,15 +19,15 @@ Description: Pip the penguin has lost the Golden Egg! Follow Pip, Hops the bunny
 10 The rain stopped. And look! A rainbow so high! / "Maybe the egg's at the end of the sky!"
 11 Crack! A speckled egg wobbled and shook. / Out popped Sunny the chick with a curious look!
 12 Sunny led them to the barn, so red and tall. / They peeked in the hay: no egg at all!
-13 Pip held his big glass up high to see. / "No egg yet! But Flutter, where can you be?"
+13 Pip held his magnifying glass up high to see. / "No egg yet! But Flutter, where can you be?"
 14 "No egg on my leaf," the ladybug said. / "But I saw something shine, on the hill straight ahead!"
 15 Buzz-buzz! Two bees hummed a tune on a flower. / "Rest a bit, Pip! Rest for an hour!"
 16 Hoot the owl blinked from his tree up high. / "I saw something golden... a shimmer, nearby!"
 17 Tip-tap, tip-tap, wagon wheels up the hill. / Up, up, up they went... and then they stood still.
 18 Rusty the fox cub had a kite to share. / It danced and it swooped in the springtime air.
 19 Pip held the string as the kite soared high. / "Wheee!" laughed Pip. "It's dancing in the sky!"
-20 Scout the puppy dug a hole in the ground. / He found his old bone, but no egg around!
-21 Scout was muddy! He needed a scrub. / Pip piled on the bubbles. Scrub-a-dub-dub!
+20 Bramble the puppy dug a hole in the ground. / He found his old bone, but no egg around!
+21 Bramble was muddy! He needed a scrub. / Pip piled on the bubbles. Scrub-a-dub-dub!
 22 "I saw a gold shimmer," Nutmeg said with a grin. / "Follow the path to the burrow, then in!"
 23 Tip-tap, tip-tap, down the burrow so deep, / three baby bunnies were fast asleep.
 24 Pip and Hops found a basket of eggs, painted bright. / But which one is golden? None. Not quite right!
