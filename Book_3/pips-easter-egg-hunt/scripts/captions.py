@@ -10,7 +10,7 @@ CAST = [
 # (page, caption, scene prompt) " / " = line break. Pages 1-6 art already generated (page 3 to be regenerated with wagon).
 PAGES = [
  (1, 'Pip woke to the sun, and the snow was all gone! / "Hello, Spring! Find Flutter the butterfly on the lawn!"', 'Pip the penguin stretching happily with both flippers up, one big smiling sun above, one simple round-door house outline, two big tulips. Nothing else.'),
- (2, 'Hop, hop! Here came Hops with his basket so wide. / "The Golden Egg\'s missing!" he sniffled and sighed.', 'Pip the penguin and Hops the bunny, Hops holding a big empty basket and looking worried, Pip listening kindly'),
+ (2, 'Hop, hop! Here came Hops with his basket so wide. / "The Golden Egg\'s missing!" he sniffled and sighed.', 'Pip the penguin kind and concerned with head tilted, and Hops the bunny, Hops holding a big empty basket and looking worried, Pip listening kindly'),
  (3, '"I\'ll help!" Pip said. "Let\'s pack up a snack!" / Into the wagon, then off down the track!', 'Pip the penguin pulling a big wheeled wagon holding one big picnic basket, Hops the bunny walking beside. One curved path line, no other objects.'),
  (4, 'Tip-tap, tip-tap, down the tulip row. / "Is the egg in the daisies?" Pip peeked down low.', 'Pip curious, leaning forward, peeking between big tulips and daisies in a row, a garden path'),
  (5, 'Splish! Splash! Puddles the duckling dove in the pond. / "No egg here!" he quacked. "Ask the frog just beyond!"', 'a smiling duckling named Puddles splashing in a pond with lily pads, Pip waving from the bank'),
