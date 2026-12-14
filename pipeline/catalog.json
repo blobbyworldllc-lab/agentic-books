@@ -155,9 +155,17 @@
           "rating": 5.0,
           "review_count": 19,
           "price": 7.99
+        },
+        {
+          "timestamp": "2026-12-14T16:33:25.598313+00:00",
+          "bsr": null,
+          "category_ranks": [],
+          "rating": 5.0,
+          "review_count": null,
+          "price": 7.99
         }
       ],
-      "last_checked": "2026-12-13T15:12:32.329936+00:00"
+      "last_checked": "2026-12-14T16:33:25.598313+00:00"
     },
     {
       "slug": "glitch-boy-theme-park-of-doom",
